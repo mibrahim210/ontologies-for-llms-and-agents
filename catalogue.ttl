@@ -1,0 +1,11 @@
+@prefix :     <https://example.org/shop#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+:Ebook rdfs:subClassOf :Book .
+:writtenBy rdfs:domain :Book ;
+           rdfs:range :Author .
+
+:dune_ebook a :Ebook ;
+    :writtenBy :frank_herbert ;
+    :priceEUR "8.99"^^xsd:decimal .

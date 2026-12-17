@@ -1,0 +1,22 @@
+@prefix :   <https://example.org/shop#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+:RefundRequestShape a sh:NodeShape ;
+    sh:targetNode :request ;
+    sh:class :RefundRequest ;
+    sh:property [
+        sh:path :forOrder ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:class :Order ;
+        sh:node :DeliveredOrderShape
+    ] .
+
+:DeliveredOrderShape a sh:NodeShape ;
+    sh:property [
+        sh:path :status ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:hasValue :Delivered
+    ] .

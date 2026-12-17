@@ -1,0 +1,7 @@
+PREFIX : <https://example.org/shop#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?book WHERE {
+    ?book a/rdfs:subClassOf* :Book ;
+          :writtenBy :frank_herbert .
+}
