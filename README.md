@@ -2,14 +2,10 @@
 
 This package combines the introductory explanation, practical bookshop example, agent validation pattern, and memory discussion into one general educational article.
 
-## Publish
+## Full Blog Link
 
-1. Put `ontologies-for-llms-and-agents.mdx` in your blog content directory.
-2. Copy the two PNG files from `public/static/images/` into the same path in your Next.js project.
-3. Keep the SVG versions if you want scalable or editable diagrams.
-4. The article already includes image paths, alt text, captions, and references. Adapt the front matter to your content schema if needed; reading time can be computed by your site.
+To read about it go to this post : 
 
-No framework-specific build was run because the blog repository is not attached.
 
 ## Run the examples
 
